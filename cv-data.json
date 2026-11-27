@@ -1,0 +1,450 @@
+{
+  "schema_version": 1,
+  "profile": {
+    "name": "Te Han",
+    "email": "tehan@mit.edu",
+    "office": "MIT Kavli Institute for Astrophysics and Space Research, Room 37-438N",
+    "academic_location": "Cambridge, MA",
+    "current_position": "academic.research_positions.001",
+    "links": {
+      "homepage": "https://tehanhunter.github.io",
+      "scholar": "https://scholar.google.com/citations?user=aPLmEe8AAAAJ&hl=en",
+      "github": "https://github.com/TeHanHunter",
+      "publications": "https://ui.adsabs.harvard.edu/public-libraries/i0dN71eMRXya8elFayuVLw"
+    }
+  },
+  "views": {
+    "timeline": [
+      {
+        "item": "academic.education.002",
+        "kind": "Education",
+        "row": 1
+      },
+      {
+        "item": "academic.research_positions.006",
+        "also": [
+          "academic.research_positions.007"
+        ],
+        "title": "Physics Study Room Fellow & Learning Assistant",
+        "kind": "Experience",
+        "row": 1
+      },
+      {
+        "item": "academic.research_positions.005",
+        "kind": "Experience",
+        "row": 2
+      },
+      {
+        "item": "academic.education.001",
+        "kind": "Education",
+        "row": 3
+      },
+      {
+        "item": "academic.research_positions.004",
+        "kind": "Experience",
+        "row": 3
+      },
+      {
+        "item": "academic.research_positions.003",
+        "kind": "Experience",
+        "row": 4
+      },
+      {
+        "item": "academic.research_positions.002",
+        "kind": "Experience",
+        "row": 5
+      },
+      {
+        "item": "academic.research_positions.001",
+        "kind": "Employment",
+        "row": 6
+      }
+    ],
+    "awards": [
+      "academic.awards_honors.001",
+      "academic.awards_honors.002",
+      "academic.awards_honors.003"
+    ],
+    "publications": [
+      "academic.publication_list.026",
+      "academic.publication_list.024",
+      "academic.publication_list.014",
+      "academic.publication_list.010",
+      "academic.first_author_publications.005",
+      "academic.first_author_publications.006"
+    ],
+    "presentations": [
+      "academic.talks_posters.001",
+      "academic.talks_posters.002",
+      "academic.talks_posters.003",
+      "academic.talks_posters.004",
+      "academic.talks_posters.005",
+      "academic.talks_posters.006",
+      "academic.talks_posters.007",
+      "academic.talks_posters.008",
+      "academic.talks_posters.009"
+    ],
+    "skills": [
+      "academic.skills.001",
+      "academic.skills.002",
+      "academic.skills.003",
+      "academic.skills.004",
+      "academic.skills.005"
+    ],
+    "telescope_time": [
+      "academic.awarded_telescope_time.007",
+      "academic.awarded_telescope_time.001",
+      "academic.awarded_telescope_time.002",
+      "academic.awarded_telescope_time.003",
+      "academic.awarded_telescope_time.004",
+      "academic.awarded_telescope_time.005",
+      "academic.awarded_telescope_time.006"
+    ],
+    "teaching": [
+      "academic.mentorship_teaching.001",
+      "academic.mentorship_teaching.002",
+      "academic.research_positions.004",
+      "academic.research_positions.007",
+      "academic.research_positions.006"
+    ],
+    "service": [
+      "academic.professional_service.001",
+      "academic.professional_service.002"
+    ],
+    "observing": [
+      "academic.telescope_observing.001",
+      "academic.telescope_observing.002",
+      "academic.telescope_observing.003"
+    ]
+  },
+  "entries": {
+    "academic.awarded_telescope_time.001": {
+      "id": "academic.awarded_telescope_time.001",
+      "facility": "NSF's NOIRLab (WIYN Telescope)",
+      "role": "PI",
+      "semester_or_years": "2025–2026",
+      "program_id": "2025B-665716",
+      "hours": 12.0
+    },
+    "academic.awarded_telescope_time.002": {
+      "id": "academic.awarded_telescope_time.002",
+      "facility": "UC Observatories (Keck Telescope)",
+      "role": "Co-PI",
+      "semester_or_years": "2025–2026",
+      "program_id": "2025B_U202",
+      "nights": 0.75
+    },
+    "academic.awarded_telescope_time.003": {
+      "id": "academic.awarded_telescope_time.003",
+      "facility": "McDonald Observatory (HET Telescope)",
+      "role": "Co-PI",
+      "semester_or_years": "2025",
+      "program_id": "SURFSUP",
+      "hours": 10.0
+    },
+    "academic.awarded_telescope_time.004": {
+      "id": "academic.awarded_telescope_time.004",
+      "facility": "UC Observatories (Shane Telescope)",
+      "role": "Co-PI",
+      "semester_or_years": "2024–2025",
+      "program_id": "2024B_S011",
+      "nights": 6.0
+    },
+    "academic.awarded_telescope_time.005": {
+      "id": "academic.awarded_telescope_time.005",
+      "facility": "NSF’s NOIRLab (WIYN Telescope)",
+      "role": "Co-PI",
+      "semester_or_years": "2024",
+      "program_id": "2024A-413680",
+      "hours": 13.1
+    },
+    "academic.awarded_telescope_time.006": {
+      "id": "academic.awarded_telescope_time.006",
+      "facility": "McDonald Observatory (HET Telescope)",
+      "role": "Co-PI",
+      "semester_or_years": "2022–2024",
+      "program_id": "SURFSUP",
+      "allocation_note": "multiple semesters"
+    },
+    "academic.awarded_telescope_time.007": {
+      "id": "academic.awarded_telescope_time.007",
+      "facility": "Gemini South (GMOS-S)",
+      "role": "PI",
+      "hours": 1.23,
+      "semester_or_years": "2026B",
+      "program_id": "GS-2026B-DD-106",
+      "program_type": "Director's Discretionary Time",
+      "purpose": "Comet candidate follow-up",
+      "status": "awarded"
+    },
+    "academic.awards_honors.001": {
+      "id": "academic.awards_honors.001",
+      "title": "Chancellor’s Fellowship",
+      "dates": "2021–2023",
+      "institution": "UC Irvine"
+    },
+    "academic.awards_honors.002": {
+      "id": "academic.awards_honors.002",
+      "title": "Highest Honors (Honors at Graduation)",
+      "dates": "2017–2020",
+      "institution": "UC Santa Barbara"
+    },
+    "academic.awards_honors.003": {
+      "id": "academic.awards_honors.003",
+      "title": "Dean’s Honors (Letters & Science)",
+      "dates": "2018–2020",
+      "institution": "UC Santa Barbara"
+    },
+    "academic.education.001": {
+      "id": "academic.education.001",
+      "degree": "Ph.D.",
+      "field": "Physics",
+      "institution": "University of California, Irvine",
+      "short_institution": "UC Irvine",
+      "dates": "2021 – March 2026",
+      "advisor": "Paul Robertson"
+    },
+    "academic.education.002": {
+      "id": "academic.education.002",
+      "degree": "B.S.",
+      "field": "Physics",
+      "institution": "University of California, Santa Barbara",
+      "short_institution": "UC Santa Barbara",
+      "dates": "2017 – 2020",
+      "advisor": "Timothy Brandt"
+    },
+    "academic.first_author_publications.005": {
+      "id": "academic.first_author_publications.005",
+      "title": "SURFSUP: Surveying Ultrafast Rotators For SUperyoung Planets",
+      "citation": "Han, T., Robertson, P., Holcomb, R., et al. In preparation.",
+      "status": "in preparation"
+    },
+    "academic.first_author_publications.006": {
+      "id": "academic.first_author_publications.006",
+      "title": "TESS-Gaia Light Curve: Photometric Precision Analysis and New Functionalities",
+      "citation": "Han, T., Robertson, P., Haviland, J., et al. In preparation.",
+      "status": "in preparation"
+    },
+    "academic.mentorship_teaching.001": {
+      "id": "academic.mentorship_teaching.001",
+      "title": "Undergraduate Research Mentor",
+      "dates": "2024–2025",
+      "institution": "UC Irvine",
+      "teaching": {
+        "description": "Supervised Shane O'Brien & Amber Wong on a paper accepted for publication in AJ",
+        "institution_abbreviation": "UCI"
+      }
+    },
+    "academic.mentorship_teaching.002": {
+      "id": "academic.mentorship_teaching.002",
+      "title": "Teaching Assistant",
+      "dates": "2022",
+      "institution": "UC Irvine",
+      "teaching": {
+        "description": "COSMOS Cluster: California State Summer School for Mathematics and Science",
+        "institution_abbreviation": "UCI"
+      }
+    },
+    "academic.professional_service.001": {
+      "id": "academic.professional_service.001",
+      "role": "Scientific Organizing Committee",
+      "description": "ExoSoCal 2025 (UCLA)",
+      "dates": "2025"
+    },
+    "academic.professional_service.002": {
+      "id": "academic.professional_service.002",
+      "role": "Ad Hoc Referee",
+      "description": "AAS Journals (AJ; 2 manuscripts, 3 reports) and RASTI",
+      "dates": "2025–"
+    },
+    "academic.publication_list.010": {
+      "id": "academic.publication_list.010",
+      "title": "Hundreds of TESS Exoplanets Might Be Larger than We Thought",
+      "citation": "Han, T., Robertson, P., Brandt, T. D., et al. 2025, ApJL, 988, L4",
+      "url": "https://ui.adsabs.harvard.edu/abs/2025ApJ...988L...4H/"
+    },
+    "academic.publication_list.014": {
+      "id": "academic.publication_list.014",
+      "title": "NEIDSpecMatch: Stellar Parameter Estimation with NEID Spectra Using an Empirical Library",
+      "citation": "Han, T., Robertson, P., Cañas, C. I., et al. 2025, RNAAS, 9, 63",
+      "url": "https://ui.adsabs.harvard.edu/abs/2025RNAAS...9...63H/"
+    },
+    "academic.publication_list.024": {
+      "id": "academic.publication_list.024",
+      "title": "TOI-5344 b: A Saturn-like Planet Orbiting a Super-solar Metallicity M0 Dwarf",
+      "citation": "Han, T., Robertson, P., Kanodia, S., et al. 2024, AJ, 167, 4",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024AJ....167....4H/"
+    },
+    "academic.publication_list.026": {
+      "id": "academic.publication_list.026",
+      "title": "TESS-Gaia Light Curve: A PSF-based TESS FFI Light-curve Product",
+      "citation": "Han, T. & Brandt, T. D. 2023, AJ, 165, 71",
+      "url": "https://ui.adsabs.harvard.edu/abs/2023AJ....165...71H/abstract"
+    },
+    "academic.research_positions.001": {
+      "id": "academic.research_positions.001",
+      "title": "Postdoctoral Associate",
+      "institution": "MIT Kavli Institute, TESS Office",
+      "dates": "2026 – Present",
+      "short_institution": "MIT Kavli Institute",
+      "advisor": "George Ricker"
+    },
+    "academic.research_positions.002": {
+      "id": "academic.research_positions.002",
+      "title": "Visiting Graduate Student",
+      "institution": "Massachusetts Institute of Technology",
+      "dates": "2025"
+    },
+    "academic.research_positions.003": {
+      "id": "academic.research_positions.003",
+      "title": "Graduate Student Researcher",
+      "institution": "UC Irvine",
+      "dates": "2023 – 2026"
+    },
+    "academic.research_positions.004": {
+      "id": "academic.research_positions.004",
+      "title": "Teaching Assistant",
+      "institution": "UC Irvine",
+      "dates": "2021 – 2022",
+      "teaching": {
+        "description": "Courses: Physics 7E, Physics 7D, Physics 3LB, Physics 3A",
+        "institution_abbreviation": "UCI",
+        "dates": "2021–2022"
+      }
+    },
+    "academic.research_positions.005": {
+      "id": "academic.research_positions.005",
+      "title": "Lab Assistant",
+      "institution": "UC Santa Barbara",
+      "dates": "2020 – 2021"
+    },
+    "academic.research_positions.006": {
+      "id": "academic.research_positions.006",
+      "title": "Physics Study Room Fellow",
+      "institution": "UC Santa Barbara",
+      "dates": "2018 – 2020",
+      "teaching": {
+        "description": "Provided peer tutoring and problem-solving guidance",
+        "institution_abbreviation": "UCSB",
+        "dates": "2018–2020"
+      }
+    },
+    "academic.research_positions.007": {
+      "id": "academic.research_positions.007",
+      "title": "Learning Assistant",
+      "institution": "UC Santa Barbara",
+      "dates": "2018 – 2019",
+      "teaching": {
+        "description": "Course: INT 89AH",
+        "institution_abbreviation": "UCSB",
+        "dates": "2018"
+      }
+    },
+    "academic.skills.001": {
+      "id": "academic.skills.001",
+      "category": "Research Software",
+      "description": "Python, scientific pipeline development, reproducible data analysis"
+    },
+    "academic.skills.002": {
+      "id": "academic.skills.002",
+      "category": "Photometry & Time Series",
+      "description": "TESS full-frame images, PSF photometry, light curves, transit searches and modeling"
+    },
+    "academic.skills.003": {
+      "id": "academic.skills.003",
+      "category": "Spectroscopy & Exoplanets",
+      "description": "Stellar spectral analysis, radial velocities, planet characterization"
+    },
+    "academic.skills.004": {
+      "id": "academic.skills.004",
+      "category": "Communication",
+      "description": "Scientific writing and speaking, teaching, mentorship"
+    },
+    "academic.skills.005": {
+      "id": "academic.skills.005",
+      "category": "Languages",
+      "description": "Chinese (Native), English (Fluent)"
+    },
+    "academic.talks_posters.001": {
+      "id": "academic.talks_posters.001",
+      "event": "Caltech/IPAC Lunch Seminar, Caltech",
+      "topic": "The radius bias of TESS exoplanets",
+      "date": "2025.04",
+      "type": "Invited"
+    },
+    "academic.talks_posters.002": {
+      "id": "academic.talks_posters.002",
+      "event": "TESS Science Talk, MIT (Remote)",
+      "topic": "TGLC Technical Details",
+      "date": "2024.04",
+      "type": "Invited"
+    },
+    "academic.talks_posters.003": {
+      "id": "academic.talks_posters.003",
+      "event": "ExoSoCal 2023, Caltech",
+      "topic": "TOI-5344 b as a GEMS planet",
+      "date": "2023.12",
+      "type": "Invited"
+    },
+    "academic.talks_posters.004": {
+      "id": "academic.talks_posters.004",
+      "event": "TESS Science Talk, MIT",
+      "topic": "TGLC Methods",
+      "date": "2023.08",
+      "type": "Invited"
+    },
+    "academic.talks_posters.005": {
+      "id": "academic.talks_posters.005",
+      "event": "TESS Science Conference III, MIT",
+      "topic": "TGLC Performance",
+      "date": "2024.07",
+      "type": "Contributed"
+    },
+    "academic.talks_posters.006": {
+      "id": "academic.talks_posters.006",
+      "event": "TESS Mission Update, MIT",
+      "topic": "TESS-Gaia Light Curve",
+      "date": "2023.06",
+      "type": "Contributed"
+    },
+    "academic.talks_posters.007": {
+      "id": "academic.talks_posters.007",
+      "event": "ExoSoCal 2025, UCLA",
+      "topic": "The radius bias of TESS exoplanets",
+      "date": "2025",
+      "type": "Poster"
+    },
+    "academic.talks_posters.008": {
+      "id": "academic.talks_posters.008",
+      "event": "Know Thy Star, Know Thy Planet 2, Caltech",
+      "topic": "SURFSUP",
+      "date": "2025.02",
+      "type": "Poster"
+    },
+    "academic.talks_posters.009": {
+      "id": "academic.talks_posters.009",
+      "event": "CoolStars22, UCSD",
+      "topic": "SURFSUP",
+      "date": "2024.06",
+      "type": "Poster"
+    },
+    "academic.telescope_observing.001": {
+      "id": "academic.telescope_observing.001",
+      "role": "Co-PI / Observer",
+      "description": "Shane 3-m Telescope at Lick Observatory",
+      "dates": "15 nights, 2023-2024"
+    },
+    "academic.telescope_observing.002": {
+      "id": "academic.telescope_observing.002",
+      "role": "Trainee",
+      "description": "Sophia H. Levy McDonald Graduate Observational Astronomy Workshop",
+      "dates": "2022"
+    },
+    "academic.telescope_observing.003": {
+      "id": "academic.telescope_observing.003",
+      "role": "Trainee",
+      "description": "Five-hundred-meter Aperture Spherical Telescope (FAST) School",
+      "dates": "2021"
+    }
+  }
+}
