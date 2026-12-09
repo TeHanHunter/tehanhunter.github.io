@@ -73,8 +73,7 @@
       "academic.publication_list.014",
       "academic.publication_list.024",
       "academic.publication_list.026",
-      "academic.first_author_publications.005",
-      "academic.first_author_publications.006"
+      "academic.first_author_publications.005"
     ],
     "presentations": [
       "academic.talks_posters.001",
@@ -261,14 +260,8 @@
     "academic.first_author_publications.005": {
       "id": "academic.first_author_publications.005",
       "title": "SURFSUP: Surveying Ultrafast Rotators For SUperyoung Planets",
-      "citation": "Han, T., Robertson, P., Holcomb, R., et al. In preparation.",
-      "status": "in preparation"
-    },
-    "academic.first_author_publications.006": {
-      "id": "academic.first_author_publications.006",
-      "title": "TESS-Gaia Light Curve: Photometric Precision Analysis and New Functionalities",
-      "citation": "Han, T., Robertson, P., Haviland, J., et al. In preparation.",
-      "status": "in preparation"
+      "citation": "Han, T., Robertson, P., Holcomb, R., et al. Submitted.",
+      "status": "submitted"
     },
     "academic.media_coverage.001": {
       "id": "academic.media_coverage.001",
