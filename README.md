@@ -1,17 +1,14 @@
-# tehanhunter.github.io
+# Te Han’s homepage and academic CV
 
-Personal homepage hosted by GitHub Pages.
+This repository holds the GitHub Pages site and its downloadable CV. Edit publication records in `cv-data.json`. Each work has a stable record ID. The `publication_list` view orders the full bibliography, and `publications` selects the first-author papers and manuscripts. The TNO survey and ED138 precovery share one Selected Work panel in `index.html`. Its image reproduces Figure 1 of [Han et al. (2026)](https://arxiv.org/abs/2611.18452v1).
 
-## Shared CV database
+Run the following commands from the repository root with Python 3.9 or newer.
 
-The CV section of `index.html`, `cv-data.json`, and `Te_Han_CV.pdf` are generated from the shared `Te_Han_CV` source repository. That repository stores sectioned JSON records, document selections, LaTeX templates, and build scripts. Edit its `data/` records rather than maintaining separate copies of CV facts here.
-
-From the CV source repository:
-
-```bash
-python3 scripts/build_cv.py
-python3 scripts/test_cvdb.py
-python3 scripts/export_site.py --site-dir /path/to/this/checkout
+```sh
+python3 -m pip install typst==0.15.2
+python3 _cv/build.py
 ```
 
-Review the generated PDF and homepage, then commit and push the website changes. The export provides static HTML and includes only public fields. The surrounding research content and page styling remain maintained in this website repository.
+The build renders `Te_Han_CV.pdf` from `_cv/cv.typ` and updates the expandable CV panels in `index.html`. The site serves static HTML. The remaining profile markup and styles are in `index.html` and `style.css`. Preview with `python3 -m http.server 4000`.
+
+The December 2026 bibliography reconciles the previous CV with [arXiv author records](https://arxiv.org/search/?searchtype=author&query=Han%2C+Te), [ORCID](https://orcid.org/0000-0002-7127-7643), [OpenAlex](https://openalex.org/A5049693659), Crossref journal records, and [Google Scholar](https://scholar.google.com/citations?user=aPLmEe8AAAAJ). Records retain their DOI and arXiv identifier when available. The catalogue includes journal papers, research notes, public preprints, the published erratum, and the TESS Science Conference III contribution. In-preparation manuscripts appear in the selected CV section.

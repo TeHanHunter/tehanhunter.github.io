@@ -732,3 +732,20 @@ details ul li{margin:.45rem 0}
     font-size:.95rem;
   }
 }
+
+.tno-feature{
+  grid-column:1 / -1;
+  display:grid;
+  grid-template-columns:minmax(0, .85fr) minmax(0, 1.15fr);
+  align-items:center;
+  scroll-margin-top:140px;
+}
+.tno-feature figure{margin:0; border:0; background:var(--surface-alt)}
+.tno-feature .feature-media img{transform:none}
+.tno-feature figcaption{padding:.75rem 1.2rem; font-size:.85rem; color:var(--text-subtle)}
+.tno-feature h3{margin:0; font-size:clamp(1.35rem,3vw,2rem); line-height:1.2}
+.tno-feature p{margin:0}
+@media(max-width:700px){
+  .tno-feature{grid-template-columns:minmax(0,1fr)}
+  .tno-feature .feature-body{padding:1.3rem}
+}

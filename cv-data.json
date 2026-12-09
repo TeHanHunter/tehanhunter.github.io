@@ -1,5 +1,6 @@
 {
   "schema_version": 1,
+  "updated": "2026-12-09",
   "profile": {
     "name": "Te Han",
     "email": "tehan@mit.edu",
@@ -66,10 +67,12 @@
       "academic.awards_honors.003"
     ],
     "publications": [
-      "academic.publication_list.026",
-      "academic.publication_list.024",
-      "academic.publication_list.014",
+      "academic.publication_list.027",
+      "academic.publication_list.029",
       "academic.publication_list.010",
+      "academic.publication_list.014",
+      "academic.publication_list.024",
+      "academic.publication_list.026",
       "academic.first_author_publications.005",
       "academic.first_author_publications.006"
     ],
@@ -92,7 +95,6 @@
       "academic.skills.005"
     ],
     "telescope_time": [
-      "academic.awarded_telescope_time.007",
       "academic.awarded_telescope_time.001",
       "academic.awarded_telescope_time.002",
       "academic.awarded_telescope_time.003",
@@ -115,6 +117,60 @@
       "academic.telescope_observing.001",
       "academic.telescope_observing.002",
       "academic.telescope_observing.003"
+    ],
+    "publication_list": [
+      "academic.publication_list.027",
+      "academic.publication_list.028",
+      "academic.publication_list.029",
+      "academic.publication_list.031",
+      "academic.publication_list.030",
+      "academic.publication_list.032",
+      "academic.publication_list.033",
+      "academic.publication_list.006",
+      "academic.publication_list.037",
+      "academic.publication_list.039",
+      "academic.publication_list.034",
+      "academic.publication_list.004",
+      "academic.publication_list.035",
+      "academic.publication_list.001",
+      "academic.publication_list.008",
+      "academic.publication_list.038",
+      "academic.publication_list.002",
+      "academic.publication_list.036",
+      "academic.publication_list.005",
+      "academic.publication_list.003",
+      "academic.publication_list.009",
+      "academic.publication_list.007",
+      "academic.publication_list.010",
+      "academic.publication_list.012",
+      "academic.publication_list.011",
+      "academic.publication_list.013",
+      "academic.publication_list.014",
+      "academic.publication_list.015",
+      "academic.publication_list.016",
+      "academic.publication_list.017",
+      "academic.publication_list.018",
+      "academic.publication_list.019",
+      "academic.publication_list.020",
+      "academic.publication_list.021",
+      "academic.publication_list.022",
+      "academic.publication_list.023",
+      "academic.publication_list.024",
+      "academic.publication_list.025",
+      "academic.publication_list.026"
+    ],
+    "selected_coauthor": [
+      "academic.publication_list.003",
+      "academic.publication_list.006"
+    ],
+    "media_coverage": [
+      "academic.media_coverage.007",
+      "academic.media_coverage.001",
+      "academic.media_coverage.002",
+      "academic.media_coverage.003",
+      "academic.media_coverage.004",
+      "academic.media_coverage.005",
+      "academic.media_coverage.006"
     ]
   },
   "entries": {
@@ -166,17 +222,6 @@
       "program_id": "SURFSUP",
       "allocation_note": "multiple semesters"
     },
-    "academic.awarded_telescope_time.007": {
-      "id": "academic.awarded_telescope_time.007",
-      "facility": "Gemini South (GMOS-S)",
-      "role": "PI",
-      "hours": 1.85,
-      "semester_or_years": "2026B",
-      "program_id": "GS-2026B-DD-106",
-      "program_type": "Director's Discretionary Time",
-      "purpose": "Comet candidate follow-up",
-      "status": "awarded"
-    },
     "academic.awards_honors.001": {
       "id": "academic.awards_honors.001",
       "title": "Chancellor’s Fellowship",
@@ -225,13 +270,62 @@
       "citation": "Han, T., Robertson, P., Haviland, J., et al. In preparation.",
       "status": "in preparation"
     },
+    "academic.media_coverage.001": {
+      "id": "academic.media_coverage.001",
+      "outlet": "Sky & Telescope",
+      "title": "Some planets are bigger than we thought",
+      "year": 2025,
+      "url": "https://skyandtelescope.org/astronomy-news/some-planets-are-bigger-than-we-thought/"
+    },
+    "academic.media_coverage.002": {
+      "id": "academic.media_coverage.002",
+      "outlet": "Space.com",
+      "title": "Bad news for alien life? Earth-size planets may be less common than we thought",
+      "year": 2025,
+      "url": "https://www.space.com/space-exploration/search-for-life/bad-news-for-alien-life-earth-size-planets-may-be-less-common-than-we-thought"
+    },
+    "academic.media_coverage.003": {
+      "id": "academic.media_coverage.003",
+      "outlet": "Sci.News",
+      "title": "Hundreds of Exoplanets Discovered by NASA’s TESS Satellite Might Be Larger than We Thought",
+      "year": 2025,
+      "url": "https://www.sci.news/astronomy/tess-exoplanets-14070.html"
+    },
+    "academic.media_coverage.004": {
+      "id": "academic.media_coverage.004",
+      "outlet": "Earth.com",
+      "title": "Hundreds of exoplanets are much larger than we thought",
+      "year": 2025,
+      "url": "https://www.earth.com/news/hundreds-of-exoplanets-are-much-larger-than-we-thought/"
+    },
+    "academic.media_coverage.005": {
+      "id": "academic.media_coverage.005",
+      "outlet": "Orange County Register",
+      "title": "UC Irvine researchers add some clarity to search for extraterrestrial life",
+      "year": 2025,
+      "url": "https://www.ocregister.com/2025/07/16/uc-irvine-researchers-add-some-clarity-to-search-for-extraterrestrial-life/"
+    },
+    "academic.media_coverage.006": {
+      "id": "academic.media_coverage.006",
+      "outlet": "UCI News",
+      "title": "UC Irvine astronomers discover scores of exoplanets may be larger than realized",
+      "year": 2025,
+      "url": "https://news.uci.edu/2025/07/14/uc-irvine-astronomers-discover-scores-of-exoplanets-may-be-larger-than-realized/"
+    },
+    "academic.media_coverage.007": {
+      "id": "academic.media_coverage.007",
+      "outlet": "TESS at MIT",
+      "title": "Seven Years of TESS Precovery Observations of the Dwarf-planet Candidate 2026 ED138",
+      "year": 2026,
+      "url": "https://tess.mit.edu/news/seven-years-of-tess-precovery-observations-of-the-dwarf-planet-candidate-2026-ed/"
+    },
     "academic.mentorship_teaching.001": {
       "id": "academic.mentorship_teaching.001",
       "title": "Undergraduate Research Mentor",
       "dates": "2024–2025",
       "institution": "UC Irvine",
       "teaching": {
-        "description": "Supervised Shane O'Brien & Amber Wong on a paper accepted for publication in AJ",
+        "description": "Mentored Shane O’Brien and Amber Wong on their study of TOI-5916 b and TOI-6158 b, published in the Astronomical Journal (172, 117).",
         "institution_abbreviation": "UCI"
       }
     },
@@ -257,29 +351,431 @@
       "description": "AAS Journals (AJ; 2 manuscripts, 3 reports) and RASTI",
       "dates": "2025–"
     },
+    "academic.publication_list.001": {
+      "id": "academic.publication_list.001",
+      "title": "GEMS JWST: HATS-75 b A Giant Planet with a Subsolar Metallicity Atmosphere Orbiting an M Dwarf",
+      "citation": "Reza Ashtari, Jacob Lustig-Yaeger, Jessica Libby-Roberts, …, Te Han, et al. (2026). AJ, 171, 294.",
+      "url": "https://doi.org/10.3847/1538-3881/ae552c",
+      "doi": "10.3847/1538-3881/ae552c",
+      "kind": "Journal article",
+      "year": 2026,
+      "date": "2026-04-16",
+      "arxiv": "2604.07268"
+    },
+    "academic.publication_list.002": {
+      "id": "academic.publication_list.002",
+      "title": "GEMS JWST: Transmission Spectroscopy of TOI-5205b Reveals Significant Stellar Contamination and a Metal-poor Atmosphere",
+      "citation": "Caleb I. Cañas, Jacob Lustig-Yaeger, Shang-Min Tsai, …, Te Han, et al. (2026). AJ, 171, 260.",
+      "url": "https://doi.org/10.3847/1538-3881/ae4976",
+      "doi": "10.3847/1538-3881/ae4976",
+      "kind": "Journal article",
+      "year": 2026,
+      "date": "2026-03-31",
+      "arxiv": "2502.06966"
+    },
+    "academic.publication_list.003": {
+      "id": "academic.publication_list.003",
+      "title": "Searching for GEMS: The Occurrence of Giant Planets Orbiting M Dwarfs within 100 pc",
+      "citation": "Rowen I. Glusman, Caleb I. Cañas, Shubham Kanodia, Te Han, et al. (2026). AJ, 171, 146.",
+      "url": "https://doi.org/10.3847/1538-3881/ae2fbb",
+      "doi": "10.3847/1538-3881/ae2fbb",
+      "kind": "Journal article",
+      "year": 2026,
+      "date": "2026-02-11",
+      "arxiv": "2509.08773"
+    },
+    "academic.publication_list.004": {
+      "id": "academic.publication_list.004",
+      "title": "Revisiting the Exo-Mercury Candidate GJ 367 b with ESPRESSO and a Self-consistent Tidal Distortion Model",
+      "citation": "Rena A. Lee, Fei Dai, Ellen M. Price, Te Han, et al. (2026). AJ, 172, 39.",
+      "url": "https://doi.org/10.3847/1538-3881/ae6cec",
+      "doi": "10.3847/1538-3881/ae6cec",
+      "kind": "Journal article",
+      "year": 2026,
+      "date": "2026-06-22",
+      "arxiv": "2606.18355"
+    },
+    "academic.publication_list.005": {
+      "id": "academic.publication_list.005",
+      "title": "An Earth-sized planet on a 5.4 h orbit around a nearby K dwarf",
+      "citation": "Kaya Han Taş, Gudmundur Stefansson, Syarief N. M. Fariz, …, Te Han, et al. (2026). A&A, 707, A238.",
+      "url": "https://doi.org/10.1051/0004-6361/202556365",
+      "doi": "10.1051/0004-6361/202556365",
+      "kind": "Journal article",
+      "year": 2026,
+      "date": "2026-03",
+      "arxiv": "2507.08464"
+    },
+    "academic.publication_list.006": {
+      "id": "academic.publication_list.006",
+      "title": "Searching for GEMS: TOI-5916 b & TOI-6158 b are Two Saturn-density Planets Orbiting M2 Dwarfs",
+      "citation": "Shane O’Brien, Amber Wong, Te Han, et al. (2026). AJ, 172, 117.",
+      "url": "https://doi.org/10.3847/1538-3881/ae844e",
+      "doi": "10.3847/1538-3881/ae844e",
+      "kind": "Journal article",
+      "year": 2026,
+      "date": "2026-07-27",
+      "arxiv": "2510.11798"
+    },
+    "academic.publication_list.007": {
+      "id": "academic.publication_list.007",
+      "title": "Searching for GEMS: TOI-7149 b, an Inflated Giant Planet Causing a 12% Transit of a Fully Convective M-dwarf",
+      "citation": "Shubham Kanodia, Caleb I. Cañas, Suvrath Mahadevan, …, Te Han, et al. (2025). AJ, 170, 203.",
+      "url": "https://doi.org/10.3847/1538-3881/adf6db",
+      "doi": "10.3847/1538-3881/adf6db",
+      "kind": "Journal article",
+      "year": 2025,
+      "date": "2025-09-03",
+      "arxiv": "2506.17861"
+    },
+    "academic.publication_list.008": {
+      "id": "academic.publication_list.008",
+      "title": "The NEID Earth Twin Survey. IV. Confirming an 89 days, m sin i = 10 M⊕ Planet Orbiting a Nearby Sun-like Star",
+      "citation": "Mark R. Giovinazzi, Evan Fitzmaurice, Arvind F. Gupta, …, Te Han, et al. (2026). AJ, 171, 286.",
+      "url": "https://doi.org/10.3847/1538-3881/ae48f1",
+      "doi": "10.3847/1538-3881/ae48f1",
+      "kind": "Journal article",
+      "year": 2026,
+      "date": "2026-04-13",
+      "arxiv": "2508.18169"
+    },
+    "academic.publication_list.009": {
+      "id": "academic.publication_list.009",
+      "title": "A Catalog of M&M Eclipsing Binaries with TESS",
+      "citation": "Dominic Oddo, Diana Dragomir, Brian P. Powell, Veselin B. Kostov, Te Han (2026). ApJ, 996, 82.",
+      "url": "https://doi.org/10.3847/1538-4357/ae0c0f",
+      "doi": "10.3847/1538-4357/ae0c0f",
+      "kind": "Journal article",
+      "year": 2026,
+      "date": "2025-12-29",
+      "arxiv": "2508.13941"
+    },
     "academic.publication_list.010": {
       "id": "academic.publication_list.010",
       "title": "Hundreds of TESS Exoplanets Might Be Larger than We Thought",
-      "citation": "Han, T., Robertson, P., Brandt, T. D., et al. 2025, ApJL, 988, L4",
-      "url": "https://ui.adsabs.harvard.edu/abs/2025ApJ...988L...4H/"
+      "citation": "Te Han, Paul Robertson, Timothy D. Brandt, et al. (2025). ApJL, 988, L4.",
+      "url": "https://ui.adsabs.harvard.edu/abs/2025ApJ...988L...4H/",
+      "doi": "10.3847/2041-8213/ade794",
+      "kind": "Journal article",
+      "year": 2025,
+      "date": "2025-07-14",
+      "arxiv": "2506.19985"
+    },
+    "academic.publication_list.011": {
+      "id": "academic.publication_list.011",
+      "title": "Searching for GEMS: Two Super-Jupiters Around M Dwarfs that May have Formed via Gravitational Instability",
+      "citation": "Andrew Hotnisky, Shubham Kanodia, Jessica Libby-Roberts, …, Te Han, et al. (2025). AJ, 170, 1.",
+      "url": "https://doi.org/10.3847/1538-3881/add2ef",
+      "doi": "10.3847/1538-3881/add2ef",
+      "kind": "Journal article",
+      "year": 2025,
+      "date": "2025-06-02",
+      "arxiv": "2411.08159"
+    },
+    "academic.publication_list.012": {
+      "id": "academic.publication_list.012",
+      "title": "Searching for GEMS: Confirmation of TOI-5573 b, a Cool, Saturn-like Planet Orbiting an M Dwarf",
+      "citation": "Rachel B. Fernandes, Shubham Kanodia, Megan Delamer, …, Te Han, et al. (2025). AJ, 170, 55.",
+      "url": "https://doi.org/10.3847/1538-3881/addc51",
+      "doi": "10.3847/1538-3881/addc51",
+      "kind": "Journal article",
+      "year": 2025,
+      "date": "2025-06-26",
+      "arxiv": "2505.08947"
+    },
+    "academic.publication_list.013": {
+      "id": "academic.publication_list.013",
+      "title": "TOI-6324 b: An Earth-mass Ultra-short-period Planet Transiting a Nearby M Dwarf",
+      "citation": "Rena A. Lee, Fei Dai, Andrew W. Howard, …, Te Han, et al. (2025). ApJL, 983, L36.",
+      "url": "https://doi.org/10.3847/2041-8213/adadd7",
+      "doi": "10.3847/2041-8213/adadd7",
+      "kind": "Journal article",
+      "year": 2025,
+      "date": "2025-04-16",
+      "arxiv": "2502.16087"
     },
     "academic.publication_list.014": {
       "id": "academic.publication_list.014",
       "title": "NEIDSpecMatch: Stellar Parameter Estimation with NEID Spectra Using an Empirical Library",
-      "citation": "Han, T., Robertson, P., Cañas, C. I., et al. 2025, RNAAS, 9, 63",
-      "url": "https://ui.adsabs.harvard.edu/abs/2025RNAAS...9...63H/"
+      "citation": "Te Han, Paul Robertson, Caleb I. Cañas, et al. (2025). RNAAS, 9, 63.",
+      "url": "https://ui.adsabs.harvard.edu/abs/2025RNAAS...9...63H/",
+      "doi": "10.3847/2515-5172/adc264",
+      "kind": "Research note",
+      "year": 2025,
+      "date": "2025-03-24",
+      "arxiv": "2503.16729"
+    },
+    "academic.publication_list.015": {
+      "id": "academic.publication_list.015",
+      "title": "Searching for GEMS: TOI-5688 A b, a Low-density Giant Orbiting a High-metallicity Early M-dwarf",
+      "citation": "Varghese Reji, Shubham Kanodia, Joe P. Ninan, …, Te Han, et al. (2025). AJ, 169, 187.",
+      "url": "https://doi.org/10.3847/1538-3881/ada7ea",
+      "doi": "10.3847/1538-3881/ada7ea",
+      "kind": "Journal article",
+      "year": 2025,
+      "date": "2025-03-03",
+      "arxiv": "2409.01371"
+    },
+    "academic.publication_list.016": {
+      "id": "academic.publication_list.016",
+      "title": "Jitter Across 15 yr: Leveraging Precise Photometry from Kepler and TESS to Extract Exoplanets from Radial Velocity Time Series",
+      "citation": "Corey Beard, Paul Robertson, Jack Lubin, Te Han, et al. (2025). AJ, 169, 92.",
+      "url": "https://doi.org/10.3847/1538-3881/ad9eb0",
+      "doi": "10.3847/1538-3881/ad9eb0",
+      "kind": "Journal article",
+      "year": 2025,
+      "date": "2025-01-24",
+      "arxiv": "2412.11329"
+    },
+    "academic.publication_list.017": {
+      "id": "academic.publication_list.017",
+      "title": "A Fourth Planet in the Kepler-51 System Revealed by Transit Timing Variations",
+      "citation": "Kento Masuda, Jessica E. Libby-Roberts, John H. Livingston, …, Te Han, et al. (2024). AJ, 168, 294.",
+      "url": "https://doi.org/10.3847/1538-3881/ad83d3",
+      "doi": "10.3847/1538-3881/ad83d3",
+      "kind": "Journal article",
+      "year": 2024,
+      "date": "2024-12-01",
+      "arxiv": "2410.01625"
+    },
+    "academic.publication_list.018": {
+      "id": "academic.publication_list.018",
+      "title": "Searching for GEMS: Characterizing Six Giant Planets Around Cool Dwarfs",
+      "citation": "Shubham Kanodia, Arvind F. Gupta, Caleb I. Cañas, …, Te Han, et al. (2024). AJ, 168, 235.",
+      "url": "https://doi.org/10.3847/1538-3881/ad7796",
+      "doi": "10.3847/1538-3881/ad7796",
+      "kind": "Journal article",
+      "year": 2024,
+      "date": "2024-11-04",
+      "arxiv": "2408.14694"
+    },
+    "academic.publication_list.019": {
+      "id": "academic.publication_list.019",
+      "title": "Utilizing Photometry from Multiple Sources to Mitigate Stellar Variability in Precise Radial Velocities: A Case Study of Kepler-21",
+      "citation": "Corey Beard, Paul Robertson, Mark R. Giovinazzi, …, Te Han, et al. (2024). AJ, 168, 149.",
+      "url": "https://doi.org/10.3847/1538-3881/ad6b22",
+      "doi": "10.3847/1538-3881/ad6b22",
+      "kind": "Journal article",
+      "year": 2024,
+      "date": "2024-09-11",
+      "arxiv": "2408.02873"
+    },
+    "academic.publication_list.020": {
+      "id": "academic.publication_list.020",
+      "title": "An Earth-sized Planet on the Verge of Tidal Disruption",
+      "citation": "Fei Dai, Andrew W. Howard, Samuel Halverson, …, Te Han, et al. (2024). AJ, 168, 101.",
+      "url": "https://doi.org/10.3847/1538-3881/ad5a7d",
+      "doi": "10.3847/1538-3881/ad5a7d",
+      "kind": "Journal article",
+      "year": 2024,
+      "date": "2024-08-01",
+      "arxiv": "2407.21167"
+    },
+    "academic.publication_list.021": {
+      "id": "academic.publication_list.021",
+      "title": "TESS-Gaia Light Curve: High-precision, Dilution-free TESS FFI PSF Light Curve",
+      "citation": "Te Han, Paul Robertson, and Timothy D. Brandt (2024). TESS Science Conference III, contribution 8.",
+      "url": "https://zenodo.org/records/13409799",
+      "kind": "Conference contribution",
+      "year": 2024,
+      "date": "2024-07"
+    },
+    "academic.publication_list.022": {
+      "id": "academic.publication_list.022",
+      "title": "Searching for Giant Exoplanets around M-dwarf Stars (GEMS) I: Survey Motivation",
+      "citation": "Shubham Kanodia, Caleb I. Cañas, Suvrath Mahadevan, …, Te Han, et al. (2024). AJ, 167, 161.",
+      "url": "https://doi.org/10.3847/1538-3881/ad27cb",
+      "doi": "10.3847/1538-3881/ad27cb",
+      "kind": "Journal article",
+      "year": 2024,
+      "date": "2024-03-15",
+      "arxiv": "2402.04946"
+    },
+    "academic.publication_list.023": {
+      "id": "academic.publication_list.023",
+      "title": "TOI-4201: An Early M Dwarf Hosting a Massive Transiting Jupiter Stretching Theories of Core Accretion",
+      "citation": "Megan Delamer, Shubham Kanodia, Caleb I. Cañas, …, Te Han, et al. (2024). ApJL, 962, L22.",
+      "url": "https://doi.org/10.3847/2041-8213/ad1a19",
+      "doi": "10.3847/2041-8213/ad1a19",
+      "kind": "Journal article",
+      "year": 2024,
+      "date": "2024-02-01",
+      "arxiv": "2307.06880"
     },
     "academic.publication_list.024": {
       "id": "academic.publication_list.024",
       "title": "TOI-5344 b: A Saturn-like Planet Orbiting a Super-solar Metallicity M0 Dwarf",
-      "citation": "Han, T., Robertson, P., Kanodia, S., et al. 2024, AJ, 167, 4",
-      "url": "https://ui.adsabs.harvard.edu/abs/2024AJ....167....4H/"
+      "citation": "Te Han, Paul Robertson, Shubham Kanodia, et al. (2024). AJ, 167, 4.",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024AJ....167....4H/",
+      "doi": "10.3847/1538-3881/ad09c2",
+      "kind": "Journal article",
+      "year": 2024,
+      "date": "2023-12-04",
+      "arxiv": "2310.20634"
+    },
+    "academic.publication_list.025": {
+      "id": "academic.publication_list.025",
+      "title": "The Unusual M-dwarf Warm Jupiter TOI-1899 b: Refinement of Orbital and Planetary Parameters",
+      "citation": "Andrea S. J. Lin, Jessica E. Libby-Roberts, Jaime A. Alvarado-Montes, …, Te Han, et al. (2023). AJ, 166, 90.",
+      "url": "https://doi.org/10.3847/1538-3881/ace1ef",
+      "doi": "10.3847/1538-3881/ace1ef",
+      "kind": "Journal article",
+      "year": 2023,
+      "date": "2023-08-03",
+      "arxiv": "2301.10837"
     },
     "academic.publication_list.026": {
       "id": "academic.publication_list.026",
-      "title": "TESS-Gaia Light Curve: A PSF-based TESS FFI Light-curve Product",
-      "citation": "Han, T. & Brandt, T. D. 2023, AJ, 165, 71",
-      "url": "https://ui.adsabs.harvard.edu/abs/2023AJ....165...71H/abstract"
+      "title": "TESS–Gaia Light Curve: A PSF-based TESS FFI Light-curve Product",
+      "citation": "Te Han, Timothy D. Brandt (2023). AJ, 165, 71.",
+      "url": "https://ui.adsabs.harvard.edu/abs/2023AJ....165...71H/abstract",
+      "doi": "10.3847/1538-3881/acaaa7",
+      "kind": "Journal article",
+      "year": 2023,
+      "date": "2023-01-26",
+      "arxiv": "2301.03704"
+    },
+    "academic.publication_list.027": {
+      "id": "academic.publication_list.027",
+      "title": "Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS",
+      "citation": "Te Han, Jeroen Audenaert, Avi Shporer, Daniel Muthukrishna, George R. Ricker (2026). arXiv:2611.18452.",
+      "url": "https://doi.org/10.48550/arxiv.2611.18452",
+      "doi": "10.48550/arxiv.2611.18452",
+      "kind": "Preprint",
+      "year": 2026,
+      "date": "2026-11-13",
+      "arxiv": "2611.18452"
+    },
+    "academic.publication_list.028": {
+      "id": "academic.publication_list.028",
+      "title": "JWST Rocky Worlds DDT Observations of LTT 1445 A b and c in Secondary Eclipse Using MIRI/F1500W",
+      "citation": "Jegug Ih, Shubham Kanodia, Nicholas Wogan, …, Te Han, et al. (2026). arXiv:2611.17300.",
+      "url": "https://doi.org/10.48550/arxiv.2611.17300",
+      "doi": "10.48550/arxiv.2611.17300",
+      "kind": "Preprint",
+      "year": 2026,
+      "date": "2026-11-12",
+      "arxiv": "2611.17300"
+    },
+    "academic.publication_list.029": {
+      "id": "academic.publication_list.029",
+      "title": "Seven Years of TESS Precovery Observations of the Dwarf-planet Candidate 2026 ED138",
+      "citation": "Te Han, Jeroen Audenaert, Daniel Muthukrishna, Matthew Holman, George R. Ricker (2026). RNAAS, 10, 332.",
+      "url": "https://doi.org/10.3847/2515-5172/aec006",
+      "doi": "10.3847/2515-5172/aec006",
+      "kind": "Research note",
+      "year": 2026,
+      "date": "2026-11-11",
+      "arxiv": "2610.40106"
+    },
+    "academic.publication_list.030": {
+      "id": "academic.publication_list.030",
+      "title": "ExoVetter and a TESS Exoplanet Transit Search of Kepler Stars as Ground Truth",
+      "citation": "Matthew M. Dallas, Susan E. Mullally, Fergal Mullally, Michelle Kunimoto, Te Han, Timothy D. Brandt (2026). PASP, 138, 104504.",
+      "url": "https://doi.org/10.1088/1538-3873/aeab34",
+      "doi": "10.1088/1538-3873/aeab34",
+      "kind": "Journal article",
+      "year": 2026,
+      "date": "2026-10-01",
+      "arxiv": "2610.32949"
+    },
+    "academic.publication_list.031": {
+      "id": "academic.publication_list.031",
+      "title": "The Occurrence of Circumbinary Planets Around TESS M-dwarf Eclipsing Binaries",
+      "citation": "Dominic Oddo, Diana Dragomir, David V. Martin, Wata Tubthong, Te Han (2026). arXiv:2610.22625.",
+      "url": "https://doi.org/10.48550/arxiv.2610.22625",
+      "doi": "10.48550/arxiv.2610.22625",
+      "kind": "Preprint",
+      "year": 2026,
+      "date": "2026-10-15",
+      "arxiv": "2610.22625"
+    },
+    "academic.publication_list.032": {
+      "id": "academic.publication_list.032",
+      "title": "The NEID Earth Twin Survey. VI. Discovery of a Low-Mass Planet Orbiting HD 126053 and RV Signals Near the Rotation Periods of HD 168009 and HD 10780",
+      "citation": "Arvind F. Gupta, Sarah E. Logsdon, Jacob K. Luhn, …, Te Han, et al. (2026). arXiv:2609.32097.",
+      "url": "https://doi.org/10.48550/arxiv.2609.32097",
+      "doi": "10.48550/arxiv.2609.32097",
+      "kind": "Preprint",
+      "year": 2026,
+      "date": "2026-09-26",
+      "arxiv": "2609.32097"
+    },
+    "academic.publication_list.033": {
+      "id": "academic.publication_list.033",
+      "title": "GEMS JWST: Hold on to Your HATS(-6 b), a Subsolar-metallicity Giant Planet with Water, Methane, and Ammonia in its Atmosphere",
+      "citation": "Giannina Guzmán Caloca, Caleb I. Cañas, Nicole L. Wallack, …, Te Han, et al. (2026). AJ, 172, 193.",
+      "url": "https://doi.org/10.3847/1538-3881/ae9858",
+      "doi": "10.3847/1538-3881/ae9858",
+      "kind": "Journal article",
+      "year": 2026,
+      "date": "2026-09-08",
+      "arxiv": "2608.16990"
+    },
+    "academic.publication_list.034": {
+      "id": "academic.publication_list.034",
+      "title": "Searching for GEMS: Three Warm Saturns and a Super-Jupiter Orbiting Four Early M Dwarfs",
+      "citation": "Pranav H. Premnath, Paul Robertson, Shubham Kanodia, …, Te Han, et al. (2026). AJ, 172, 92.",
+      "url": "https://doi.org/10.3847/1538-3881/ae82d3",
+      "doi": "10.3847/1538-3881/ae82d3",
+      "kind": "Journal article",
+      "year": 2026,
+      "date": "2026-07-16",
+      "arxiv": "2604.27064"
+    },
+    "academic.publication_list.035": {
+      "id": "academic.publication_list.035",
+      "title": "Searching for GEMS: Discovery of the Nearby Post-common-envelope Binary System TIC-460388167",
+      "citation": "Alexandra Boone, Henry A. Kobulnicky, Caleb I. Cañas, …, Te Han, et al. (2026). ApJ, 1003, 145.",
+      "url": "https://doi.org/10.3847/1538-4357/ae6246",
+      "doi": "10.3847/1538-4357/ae6246",
+      "kind": "Journal article",
+      "year": 2026,
+      "date": "2026-05-21",
+      "arxiv": "2604.07527"
+    },
+    "academic.publication_list.036": {
+      "id": "academic.publication_list.036",
+      "title": "QLP Data Release Notes 004: TESS-Gaia Light Curve Photometry Implementation",
+      "citation": "Glen Petitpas, Jack Haviland, Te Han, et al. (2026). RNAAS, 10, 69.",
+      "url": "https://doi.org/10.3847/2515-5172/ae5790",
+      "doi": "10.3847/2515-5172/ae5790",
+      "kind": "Research note",
+      "year": 2026,
+      "date": "2026-03-27",
+      "arxiv": "2603.22236"
+    },
+    "academic.publication_list.037": {
+      "id": "academic.publication_list.037",
+      "title": "GEMS JWST: A Subsolar Metallicity Atmosphere for Giant Planet TOI-5293 A b Orbiting a Rapidly Changing M Dwarf",
+      "citation": "Shubham Kanodia, Caleb I. Cañas, Jacob Lustig-Yaeger, …, Te Han, et al. (2026). ApJ, 1006, 119.",
+      "url": "https://doi.org/10.3847/1538-4357/ae801f",
+      "doi": "10.3847/1538-4357/ae801f",
+      "kind": "Journal article",
+      "year": 2026,
+      "date": "2026-07-20",
+      "arxiv": "2603.16464"
+    },
+    "academic.publication_list.038": {
+      "id": "academic.publication_list.038",
+      "title": "TOI-1259Ab: A warm Jupiter orbiting a K-dwarf white-dwarf binary on a low-obliquity orbit",
+      "citation": "Hugo Veldhuis, Juan I. Espinoza-Retamal, Gudmundur Stefansson, …, Te Han, et al. (2026). A&A, 708, A272.",
+      "url": "https://doi.org/10.1051/0004-6361/202556348",
+      "doi": "10.1051/0004-6361/202556348",
+      "kind": "Journal article",
+      "year": 2026,
+      "date": "2026-04",
+      "arxiv": "2507.07737"
+    },
+    "academic.publication_list.039": {
+      "id": "academic.publication_list.039",
+      "title": "Erratum: “A Catalog of M&M Eclipsing Binaries with TESS” (2026, ApJ, 996, 82)",
+      "citation": "Dominic Oddo, Diana Dragomir, Brian P. Powell, Veselin B. Kostov, Te Han (2026). ApJ, 1006, 112.",
+      "url": "https://doi.org/10.3847/1538-4357/ae82f4",
+      "doi": "10.3847/1538-4357/ae82f4",
+      "kind": "Erratum",
+      "year": 2026,
+      "date": "2026-07-17"
     },
     "academic.research_positions.001": {
       "id": "academic.research_positions.001",
