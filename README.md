@@ -1,6 +1,8 @@
 # Te Han’s homepage and academic CV
 
-This repository holds the GitHub Pages site and its downloadable CV. Edit publication records in `cv-data.json`. Each work has a stable record ID. The `publication_list` view orders the full bibliography, and `publications` selects the first-author papers and manuscripts. The TNO survey and ED138 precovery share one Selected Work panel in `index.html`. Its image reproduces Figure 1 of [Han et al. (2026)](https://arxiv.org/abs/2611.18452v1).
+This repository holds the GitHub Pages site and its downloadable CV. Edit publication records in `cv-data.json`. Each work has a stable record ID. The `publication_list` view orders the full bibliography, and `publications` selects the first-author papers and manuscripts.
+
+The TESS TNO-2 and 2026 ED138 cards each reproduce Figure 1 from their respective papers by Han et al. (2026). The ED138 figure is a lossless WebP copy of the published PNG. [Eleven-object survey](https://arxiv.org/abs/2611.18452v1) · [ED138 precovery figure](https://arxiv.org/html/2610.40106v1#S2.F1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 Run the following commands from the repository root with Python 3.9 or newer.
 
