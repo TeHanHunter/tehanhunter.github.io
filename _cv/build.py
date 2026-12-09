@@ -76,7 +76,11 @@ def cv_panels(data):
 
     lines = panel("Awards & honors", entry_list(select("awards"), awards))
     lines += panel("First-author publications & manuscripts", entry_list(select("publications"), paper_text))
-    lines += panel(f"All publications ({len(papers)})", all_papers)
+    lines += panel(f"All publications ({len(papers)})", [
+        '          <div id="publications" role="group" aria-label="All publications" tabindex="-1">',
+        *("  " + line for line in all_papers),
+        "          </div>",
+    ])
     lines += panel("Awarded telescope time", entry_list(select("telescope_time"), telescope_text))
     lines += panel("Talks & posters", entry_list(select("presentations"), talk))
     activities = select("teaching") + select("service") + select("observing")

@@ -29,14 +29,15 @@
       <a class="brand brand-img" href="#top" aria-label="Home">
         <img src="logo.svg" alt="TH monogram">
       </a>
-      <nav class="nav" aria-label="Primary">
+      <button class="sections-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>Sections</button>
+      <nav class="nav" id="primary-nav" aria-label="Primary">
         <a href="#about">About</a>
         <a href="#research">Research</a>
         <a href="#spotlight">Spotlight</a>
         <a href="#cv">CV</a>
         <a href="#contact">Contact</a>
       </nav>
-      <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+      <button id="themeToggle" class="theme-toggle" aria-label="Dark mode" aria-pressed="false">
         <i class="fa-solid fa-circle-half-stroke"></i>
       </button>
     </div>
@@ -45,14 +46,14 @@
   <main>
     <section class="hero">
       <div class="hero-media">
-        <img class="avatar" src="avatar.jpeg" alt="Portrait of Te Han" loading="lazy">
+        <img class="avatar" src="avatar.jpeg" width="220" height="220" alt="Portrait of Te Han">
       </div>
       <div class="hero-content">
         <span class="eyebrow">Astrophysicist & Planet Hunter</span>
         <h1><span class="hero-name">Te Han</span></h1>
         <p>
-          Postdoctoral Associate at MIT, working in the TESS office at the Kavli Institute for Astrophysics and Space Research.
-          I build surveys and data tools that reveal how planets grow around stars of every kind.
+          I’m a postdoctoral associate in the TESS office at MIT’s Kavli Institute.
+          I use TESS to find planets around other stars and trace distant objects in our own solar system.
         </p>
         <div class="hero-meta">
           <span class="hero-meta-item">
@@ -96,10 +97,10 @@
       <div class="section-grid">
         <div class="panel">
           <p>
-            I’m an astronomer who loves turning huge, messy datasets into clear stories about planets and the stars they orbit. I build tools and methods that help uncover what standard surveys might overlook — from better <span class="inline-highlight">TESS photometry</span> to new ways of combining transits, <span class="inline-highlight">radial velocities</span>, and results from the <span class="inline-highlight">GEMS survey</span>.
+            When light from several stars falls on the same TESS pixel, a planet crossing its star can look smaller than it is. I build and share tools that separate the starlight so we can measure the planet more accurately.
           </p>
           <p>
-            I care about making data not just accurate, but <em>useful</em> — for myself and for the broader community. I like solving tricky problems, sharing what I learn, and building things that help others explore how planets form, evolve, and survive around some of the most extreme stars of the galaxy.
+            In the GEMS survey, I combine transit observations with radial velocities to study how giant planets form around small stars.
           </p>
         </div>
         <div class="panel accent">
@@ -163,9 +164,9 @@
         </article>
         <article class="feature-card">
           <figure class="feature-media">
-            <div class="feature-media-frame">
-              <img src="tglc_image.png" alt="TESS–Gaia Light Curve performance visualization">
-            </div>
+            <a class="feature-media-frame" href="tglc_image.png" aria-label="Enlarge the TESS–Gaia light curve performance figure">
+              <img src="tglc-preview.webp" width="1000" height="996" loading="lazy" alt="TESS–Gaia light curve performance figure">
+            </a>
           </figure>
           <div class="feature-body">
             <h3>TESS–Gaia Light Curve: A PSF-based TESS FFI Light-curve Product</h3>
@@ -184,9 +185,9 @@
         </article>
         <article class="feature-card">
           <figure class="feature-media">
-            <div class="feature-media-frame">
-              <img src="hundreds_of_TESS.png" alt="Visualization of TESS radius bias for hundreds of exoplanets">
-            </div>
+            <a class="feature-media-frame" href="hundreds_of_TESS.png" aria-label="Enlarge the TESS exoplanet radius bias figure">
+              <img src="hundreds_of_TESS.png" width="1286" height="1246" loading="lazy" alt="TESS radius bias for hundreds of exoplanets">
+            </a>
           </figure>
           <div class="feature-body">
             <h3>Hundreds of TESS Exoplanets Might Be Larger than We Thought</h3>
@@ -205,9 +206,9 @@
         </article>
         <article class="feature-card">
           <figure class="feature-media">
-            <div class="feature-media-frame">
-              <img src="GEMS.png" alt="GEMS survey visualization of TOI-5344 b discovery">
-            </div>
+            <a class="feature-media-frame" href="GEMS.png" aria-label="Enlarge the TOI-5344 b discovery figure">
+              <img src="GEMS.png" width="1500" height="1500" loading="lazy" alt="GEMS survey measurements of TOI-5344 b">
+            </a>
           </figure>
           <div class="feature-body">
             <h3>TOI-5344 b: A Saturn-like Planet Orbiting a Super-solar Metallicity M0 Dwarf</h3>
@@ -235,8 +236,8 @@
       <div class="card-grid">
         <article class="card">
           <p class="muted"><time datetime="2026-11-13">November 13, 2026</time></p>
-          <h3>Eight years of TESS observations</h3>
-          <p>For the eleven newly identified objects, ground-based archives extended the observations to spans ranging from two to twenty years.</p>
+          <h3>Ground-based archives extend the orbital arcs of eleven TNOs</h3>
+          <p>We traced the eleven TESS discoveries through earlier images. Their observations now span two to twenty years.</p>
           <a href="#tess-tnos">See the eleven orbits</a>
         </article>
         <article class="card">
@@ -257,7 +258,7 @@
     <section id="cv" class="section">
       <div class="section-heading">
         <h2>Curriculum vitae</h2>
-        <p><a href="Te_Han_CV.pdf">Download the full CV (PDF)</a> · Updated <time datetime="2026-12-09">December 2026</time></p>
+        <p class="cv-links"><a href="Te_Han_CV.pdf">Download the full CV (PDF)</a> <a href="#publications">Jump to publications</a> <span>Updated <time datetime="2026-12-09">December 2026</time></span></p>
       </div>
       <div class="timeline" aria-label="Education and positions timeline"><div class="resume-timeline">
         <article class="resume-item education" style="--resume-row:1;" data-cv-id="academic.education.002">
@@ -320,57 +321,59 @@
         </details>
         <details>
           <summary>All publications (39)</summary>
-          <h3>2026</h3>
-          <ul class="pub-list">
-            <li data-cv-id="academic.publication_list.027"><em><a href="https://doi.org/10.48550/arxiv.2611.18452">Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS</a></em>. Te Han, Jeroen Audenaert, Avi Shporer, Daniel Muthukrishna, George R. Ricker (2026). arXiv:2611.18452.</li>
-            <li data-cv-id="academic.publication_list.028"><em><a href="https://doi.org/10.48550/arxiv.2611.17300">JWST Rocky Worlds DDT Observations of LTT 1445 A b and c in Secondary Eclipse Using MIRI/F1500W</a></em>. Jegug Ih, Shubham Kanodia, Nicholas Wogan, …, Te Han, et al. (2026). arXiv:2611.17300.</li>
-            <li data-cv-id="academic.publication_list.029"><em><a href="https://doi.org/10.3847/2515-5172/aec006">Seven Years of TESS Precovery Observations of the Dwarf-planet Candidate 2026 ED138</a></em>. Te Han, Jeroen Audenaert, Daniel Muthukrishna, Matthew Holman, George R. Ricker (2026). RNAAS, 10, 332.</li>
-            <li data-cv-id="academic.publication_list.031"><em><a href="https://doi.org/10.48550/arxiv.2610.22625">The Occurrence of Circumbinary Planets Around TESS M-dwarf Eclipsing Binaries</a></em>. Dominic Oddo, Diana Dragomir, David V. Martin, Wata Tubthong, Te Han (2026). arXiv:2610.22625.</li>
-            <li data-cv-id="academic.publication_list.030"><em><a href="https://doi.org/10.1088/1538-3873/aeab34">ExoVetter and a TESS Exoplanet Transit Search of Kepler Stars as Ground Truth</a></em>. Matthew M. Dallas, Susan E. Mullally, Fergal Mullally, Michelle Kunimoto, Te Han, Timothy D. Brandt (2026). PASP, 138, 104504.</li>
-            <li data-cv-id="academic.publication_list.032"><em><a href="https://doi.org/10.48550/arxiv.2609.32097">The NEID Earth Twin Survey. VI. Discovery of a Low-Mass Planet Orbiting HD 126053 and RV Signals Near the Rotation Periods of HD 168009 and HD 10780</a></em>. Arvind F. Gupta, Sarah E. Logsdon, Jacob K. Luhn, …, Te Han, et al. (2026). arXiv:2609.32097.</li>
-            <li data-cv-id="academic.publication_list.033"><em><a href="https://doi.org/10.3847/1538-3881/ae9858">GEMS JWST: Hold on to Your HATS(-6 b), a Subsolar-metallicity Giant Planet with Water, Methane, and Ammonia in its Atmosphere</a></em>. Giannina Guzmán Caloca, Caleb I. Cañas, Nicole L. Wallack, …, Te Han, et al. (2026). AJ, 172, 193.</li>
-            <li data-cv-id="academic.publication_list.006"><em><a href="https://doi.org/10.3847/1538-3881/ae844e">Searching for GEMS: TOI-5916 b &amp; TOI-6158 b are Two Saturn-density Planets Orbiting M2 Dwarfs</a></em>. Shane O’Brien, Amber Wong, Te Han, et al. (2026). AJ, 172, 117.</li>
-            <li data-cv-id="academic.publication_list.037"><em><a href="https://doi.org/10.3847/1538-4357/ae801f">GEMS JWST: A Subsolar Metallicity Atmosphere for Giant Planet TOI-5293 A b Orbiting a Rapidly Changing M Dwarf</a></em>. Shubham Kanodia, Caleb I. Cañas, Jacob Lustig-Yaeger, …, Te Han, et al. (2026). ApJ, 1006, 119.</li>
-            <li data-cv-id="academic.publication_list.039"><em><a href="https://doi.org/10.3847/1538-4357/ae82f4">Erratum: “A Catalog of M&amp;M Eclipsing Binaries with TESS” (2026, ApJ, 996, 82)</a></em>. Dominic Oddo, Diana Dragomir, Brian P. Powell, Veselin B. Kostov, Te Han (2026). ApJ, 1006, 112.</li>
-            <li data-cv-id="academic.publication_list.034"><em><a href="https://doi.org/10.3847/1538-3881/ae82d3">Searching for GEMS: Three Warm Saturns and a Super-Jupiter Orbiting Four Early M Dwarfs</a></em>. Pranav H. Premnath, Paul Robertson, Shubham Kanodia, …, Te Han, et al. (2026). AJ, 172, 92.</li>
-            <li data-cv-id="academic.publication_list.004"><em><a href="https://doi.org/10.3847/1538-3881/ae6cec">Revisiting the Exo-Mercury Candidate GJ 367 b with ESPRESSO and a Self-consistent Tidal Distortion Model</a></em>. Rena A. Lee, Fei Dai, Ellen M. Price, Te Han, et al. (2026). AJ, 172, 39.</li>
-            <li data-cv-id="academic.publication_list.035"><em><a href="https://doi.org/10.3847/1538-4357/ae6246">Searching for GEMS: Discovery of the Nearby Post-common-envelope Binary System TIC-460388167</a></em>. Alexandra Boone, Henry A. Kobulnicky, Caleb I. Cañas, …, Te Han, et al. (2026). ApJ, 1003, 145.</li>
-            <li data-cv-id="academic.publication_list.001"><em><a href="https://doi.org/10.3847/1538-3881/ae552c">GEMS JWST: HATS-75 b A Giant Planet with a Subsolar Metallicity Atmosphere Orbiting an M Dwarf</a></em>. Reza Ashtari, Jacob Lustig-Yaeger, Jessica Libby-Roberts, …, Te Han, et al. (2026). AJ, 171, 294.</li>
-            <li data-cv-id="academic.publication_list.008"><em><a href="https://doi.org/10.3847/1538-3881/ae48f1">The NEID Earth Twin Survey. IV. Confirming an 89 days, m sin i = 10 M⊕ Planet Orbiting a Nearby Sun-like Star</a></em>. Mark R. Giovinazzi, Evan Fitzmaurice, Arvind F. Gupta, …, Te Han, et al. (2026). AJ, 171, 286.</li>
-            <li data-cv-id="academic.publication_list.038"><em><a href="https://doi.org/10.1051/0004-6361/202556348">TOI-1259Ab: A warm Jupiter orbiting a K-dwarf white-dwarf binary on a low-obliquity orbit</a></em>. Hugo Veldhuis, Juan I. Espinoza-Retamal, Gudmundur Stefansson, …, Te Han, et al. (2026). A&amp;A, 708, A272.</li>
-            <li data-cv-id="academic.publication_list.002"><em><a href="https://doi.org/10.3847/1538-3881/ae4976">GEMS JWST: Transmission Spectroscopy of TOI-5205b Reveals Significant Stellar Contamination and a Metal-poor Atmosphere</a></em>. Caleb I. Cañas, Jacob Lustig-Yaeger, Shang-Min Tsai, …, Te Han, et al. (2026). AJ, 171, 260.</li>
-            <li data-cv-id="academic.publication_list.036"><em><a href="https://doi.org/10.3847/2515-5172/ae5790">QLP Data Release Notes 004: TESS-Gaia Light Curve Photometry Implementation</a></em>. Glen Petitpas, Jack Haviland, Te Han, et al. (2026). RNAAS, 10, 69.</li>
-            <li data-cv-id="academic.publication_list.005"><em><a href="https://doi.org/10.1051/0004-6361/202556365">An Earth-sized planet on a 5.4 h orbit around a nearby K dwarf</a></em>. Kaya Han Taş, Gudmundur Stefansson, Syarief N. M. Fariz, …, Te Han, et al. (2026). A&amp;A, 707, A238.</li>
-            <li data-cv-id="academic.publication_list.003"><em><a href="https://doi.org/10.3847/1538-3881/ae2fbb">Searching for GEMS: The Occurrence of Giant Planets Orbiting M Dwarfs within 100 pc</a></em>. Rowen I. Glusman, Caleb I. Cañas, Shubham Kanodia, Te Han, et al. (2026). AJ, 171, 146.</li>
-            <li data-cv-id="academic.publication_list.009"><em><a href="https://doi.org/10.3847/1538-4357/ae0c0f">A Catalog of M&amp;M Eclipsing Binaries with TESS</a></em>. Dominic Oddo, Diana Dragomir, Brian P. Powell, Veselin B. Kostov, Te Han (2026). ApJ, 996, 82.</li>
-          </ul>
-          <h3>2025</h3>
-          <ul class="pub-list">
-            <li data-cv-id="academic.publication_list.007"><em><a href="https://doi.org/10.3847/1538-3881/adf6db">Searching for GEMS: TOI-7149 b, an Inflated Giant Planet Causing a 12% Transit of a Fully Convective M-dwarf</a></em>. Shubham Kanodia, Caleb I. Cañas, Suvrath Mahadevan, …, Te Han, et al. (2025). AJ, 170, 203.</li>
-            <li data-cv-id="academic.publication_list.010"><em><a href="https://ui.adsabs.harvard.edu/abs/2025ApJ...988L...4H/">Hundreds of TESS Exoplanets Might Be Larger than We Thought</a></em>. Te Han, Paul Robertson, Timothy D. Brandt, et al. (2025). ApJL, 988, L4.</li>
-            <li data-cv-id="academic.publication_list.012"><em><a href="https://doi.org/10.3847/1538-3881/addc51">Searching for GEMS: Confirmation of TOI-5573 b, a Cool, Saturn-like Planet Orbiting an M Dwarf</a></em>. Rachel B. Fernandes, Shubham Kanodia, Megan Delamer, …, Te Han, et al. (2025). AJ, 170, 55.</li>
-            <li data-cv-id="academic.publication_list.011"><em><a href="https://doi.org/10.3847/1538-3881/add2ef">Searching for GEMS: Two Super-Jupiters Around M Dwarfs that May have Formed via Gravitational Instability</a></em>. Andrew Hotnisky, Shubham Kanodia, Jessica Libby-Roberts, …, Te Han, et al. (2025). AJ, 170, 1.</li>
-            <li data-cv-id="academic.publication_list.013"><em><a href="https://doi.org/10.3847/2041-8213/adadd7">TOI-6324 b: An Earth-mass Ultra-short-period Planet Transiting a Nearby M Dwarf</a></em>. Rena A. Lee, Fei Dai, Andrew W. Howard, …, Te Han, et al. (2025). ApJL, 983, L36.</li>
-            <li data-cv-id="academic.publication_list.014"><em><a href="https://ui.adsabs.harvard.edu/abs/2025RNAAS...9...63H/">NEIDSpecMatch: Stellar Parameter Estimation with NEID Spectra Using an Empirical Library</a></em>. Te Han, Paul Robertson, Caleb I. Cañas, et al. (2025). RNAAS, 9, 63.</li>
-            <li data-cv-id="academic.publication_list.015"><em><a href="https://doi.org/10.3847/1538-3881/ada7ea">Searching for GEMS: TOI-5688 A b, a Low-density Giant Orbiting a High-metallicity Early M-dwarf</a></em>. Varghese Reji, Shubham Kanodia, Joe P. Ninan, …, Te Han, et al. (2025). AJ, 169, 187.</li>
-            <li data-cv-id="academic.publication_list.016"><em><a href="https://doi.org/10.3847/1538-3881/ad9eb0">Jitter Across 15 yr: Leveraging Precise Photometry from Kepler and TESS to Extract Exoplanets from Radial Velocity Time Series</a></em>. Corey Beard, Paul Robertson, Jack Lubin, Te Han, et al. (2025). AJ, 169, 92.</li>
-          </ul>
-          <h3>2024</h3>
-          <ul class="pub-list">
-            <li data-cv-id="academic.publication_list.017"><em><a href="https://doi.org/10.3847/1538-3881/ad83d3">A Fourth Planet in the Kepler-51 System Revealed by Transit Timing Variations</a></em>. Kento Masuda, Jessica E. Libby-Roberts, John H. Livingston, …, Te Han, et al. (2024). AJ, 168, 294.</li>
-            <li data-cv-id="academic.publication_list.018"><em><a href="https://doi.org/10.3847/1538-3881/ad7796">Searching for GEMS: Characterizing Six Giant Planets Around Cool Dwarfs</a></em>. Shubham Kanodia, Arvind F. Gupta, Caleb I. Cañas, …, Te Han, et al. (2024). AJ, 168, 235.</li>
-            <li data-cv-id="academic.publication_list.019"><em><a href="https://doi.org/10.3847/1538-3881/ad6b22">Utilizing Photometry from Multiple Sources to Mitigate Stellar Variability in Precise Radial Velocities: A Case Study of Kepler-21</a></em>. Corey Beard, Paul Robertson, Mark R. Giovinazzi, …, Te Han, et al. (2024). AJ, 168, 149.</li>
-            <li data-cv-id="academic.publication_list.020"><em><a href="https://doi.org/10.3847/1538-3881/ad5a7d">An Earth-sized Planet on the Verge of Tidal Disruption</a></em>. Fei Dai, Andrew W. Howard, Samuel Halverson, …, Te Han, et al. (2024). AJ, 168, 101.</li>
-            <li data-cv-id="academic.publication_list.021"><em><a href="https://zenodo.org/records/13409799">TESS-Gaia Light Curve: High-precision, Dilution-free TESS FFI PSF Light Curve</a></em>. Te Han, Paul Robertson, and Timothy D. Brandt (2024). TESS Science Conference III, contribution 8.</li>
-            <li data-cv-id="academic.publication_list.022"><em><a href="https://doi.org/10.3847/1538-3881/ad27cb">Searching for Giant Exoplanets around M-dwarf Stars (GEMS) I: Survey Motivation</a></em>. Shubham Kanodia, Caleb I. Cañas, Suvrath Mahadevan, …, Te Han, et al. (2024). AJ, 167, 161.</li>
-            <li data-cv-id="academic.publication_list.023"><em><a href="https://doi.org/10.3847/2041-8213/ad1a19">TOI-4201: An Early M Dwarf Hosting a Massive Transiting Jupiter Stretching Theories of Core Accretion</a></em>. Megan Delamer, Shubham Kanodia, Caleb I. Cañas, …, Te Han, et al. (2024). ApJL, 962, L22.</li>
-            <li data-cv-id="academic.publication_list.024"><em><a href="https://ui.adsabs.harvard.edu/abs/2024AJ....167....4H/">TOI-5344 b: A Saturn-like Planet Orbiting a Super-solar Metallicity M0 Dwarf</a></em>. Te Han, Paul Robertson, Shubham Kanodia, et al. (2024). AJ, 167, 4.</li>
-          </ul>
-          <h3>2023</h3>
-          <ul class="pub-list">
-            <li data-cv-id="academic.publication_list.025"><em><a href="https://doi.org/10.3847/1538-3881/ace1ef">The Unusual M-dwarf Warm Jupiter TOI-1899 b: Refinement of Orbital and Planetary Parameters</a></em>. Andrea S. J. Lin, Jessica E. Libby-Roberts, Jaime A. Alvarado-Montes, …, Te Han, et al. (2023). AJ, 166, 90.</li>
-            <li data-cv-id="academic.publication_list.026"><em><a href="https://ui.adsabs.harvard.edu/abs/2023AJ....165...71H/abstract">TESS–Gaia Light Curve: A PSF-based TESS FFI Light-curve Product</a></em>. Te Han, Timothy D. Brandt (2023). AJ, 165, 71.</li>
-          </ul>
+          <div id="publications" role="group" aria-label="All publications" tabindex="-1">
+            <h3>2026</h3>
+            <ul class="pub-list">
+              <li data-cv-id="academic.publication_list.027"><em><a href="https://doi.org/10.48550/arxiv.2611.18452">Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS</a></em>. Te Han, Jeroen Audenaert, Avi Shporer, Daniel Muthukrishna, George R. Ricker (2026). arXiv:2611.18452.</li>
+              <li data-cv-id="academic.publication_list.028"><em><a href="https://doi.org/10.48550/arxiv.2611.17300">JWST Rocky Worlds DDT Observations of LTT 1445 A b and c in Secondary Eclipse Using MIRI/F1500W</a></em>. Jegug Ih, Shubham Kanodia, Nicholas Wogan, …, Te Han, et al. (2026). arXiv:2611.17300.</li>
+              <li data-cv-id="academic.publication_list.029"><em><a href="https://doi.org/10.3847/2515-5172/aec006">Seven Years of TESS Precovery Observations of the Dwarf-planet Candidate 2026 ED138</a></em>. Te Han, Jeroen Audenaert, Daniel Muthukrishna, Matthew Holman, George R. Ricker (2026). RNAAS, 10, 332.</li>
+              <li data-cv-id="academic.publication_list.031"><em><a href="https://doi.org/10.48550/arxiv.2610.22625">The Occurrence of Circumbinary Planets Around TESS M-dwarf Eclipsing Binaries</a></em>. Dominic Oddo, Diana Dragomir, David V. Martin, Wata Tubthong, Te Han (2026). arXiv:2610.22625.</li>
+              <li data-cv-id="academic.publication_list.030"><em><a href="https://doi.org/10.1088/1538-3873/aeab34">ExoVetter and a TESS Exoplanet Transit Search of Kepler Stars as Ground Truth</a></em>. Matthew M. Dallas, Susan E. Mullally, Fergal Mullally, Michelle Kunimoto, Te Han, Timothy D. Brandt (2026). PASP, 138, 104504.</li>
+              <li data-cv-id="academic.publication_list.032"><em><a href="https://doi.org/10.48550/arxiv.2609.32097">The NEID Earth Twin Survey. VI. Discovery of a Low-Mass Planet Orbiting HD 126053 and RV Signals Near the Rotation Periods of HD 168009 and HD 10780</a></em>. Arvind F. Gupta, Sarah E. Logsdon, Jacob K. Luhn, …, Te Han, et al. (2026). arXiv:2609.32097.</li>
+              <li data-cv-id="academic.publication_list.033"><em><a href="https://doi.org/10.3847/1538-3881/ae9858">GEMS JWST: Hold on to Your HATS(-6 b), a Subsolar-metallicity Giant Planet with Water, Methane, and Ammonia in its Atmosphere</a></em>. Giannina Guzmán Caloca, Caleb I. Cañas, Nicole L. Wallack, …, Te Han, et al. (2026). AJ, 172, 193.</li>
+              <li data-cv-id="academic.publication_list.006"><em><a href="https://doi.org/10.3847/1538-3881/ae844e">Searching for GEMS: TOI-5916 b &amp; TOI-6158 b are Two Saturn-density Planets Orbiting M2 Dwarfs</a></em>. Shane O’Brien, Amber Wong, Te Han, et al. (2026). AJ, 172, 117.</li>
+              <li data-cv-id="academic.publication_list.037"><em><a href="https://doi.org/10.3847/1538-4357/ae801f">GEMS JWST: A Subsolar Metallicity Atmosphere for Giant Planet TOI-5293 A b Orbiting a Rapidly Changing M Dwarf</a></em>. Shubham Kanodia, Caleb I. Cañas, Jacob Lustig-Yaeger, …, Te Han, et al. (2026). ApJ, 1006, 119.</li>
+              <li data-cv-id="academic.publication_list.039"><em><a href="https://doi.org/10.3847/1538-4357/ae82f4">Erratum: “A Catalog of M&amp;M Eclipsing Binaries with TESS” (2026, ApJ, 996, 82)</a></em>. Dominic Oddo, Diana Dragomir, Brian P. Powell, Veselin B. Kostov, Te Han (2026). ApJ, 1006, 112.</li>
+              <li data-cv-id="academic.publication_list.034"><em><a href="https://doi.org/10.3847/1538-3881/ae82d3">Searching for GEMS: Three Warm Saturns and a Super-Jupiter Orbiting Four Early M Dwarfs</a></em>. Pranav H. Premnath, Paul Robertson, Shubham Kanodia, …, Te Han, et al. (2026). AJ, 172, 92.</li>
+              <li data-cv-id="academic.publication_list.004"><em><a href="https://doi.org/10.3847/1538-3881/ae6cec">Revisiting the Exo-Mercury Candidate GJ 367 b with ESPRESSO and a Self-consistent Tidal Distortion Model</a></em>. Rena A. Lee, Fei Dai, Ellen M. Price, Te Han, et al. (2026). AJ, 172, 39.</li>
+              <li data-cv-id="academic.publication_list.035"><em><a href="https://doi.org/10.3847/1538-4357/ae6246">Searching for GEMS: Discovery of the Nearby Post-common-envelope Binary System TIC-460388167</a></em>. Alexandra Boone, Henry A. Kobulnicky, Caleb I. Cañas, …, Te Han, et al. (2026). ApJ, 1003, 145.</li>
+              <li data-cv-id="academic.publication_list.001"><em><a href="https://doi.org/10.3847/1538-3881/ae552c">GEMS JWST: HATS-75 b A Giant Planet with a Subsolar Metallicity Atmosphere Orbiting an M Dwarf</a></em>. Reza Ashtari, Jacob Lustig-Yaeger, Jessica Libby-Roberts, …, Te Han, et al. (2026). AJ, 171, 294.</li>
+              <li data-cv-id="academic.publication_list.008"><em><a href="https://doi.org/10.3847/1538-3881/ae48f1">The NEID Earth Twin Survey. IV. Confirming an 89 days, m sin i = 10 M⊕ Planet Orbiting a Nearby Sun-like Star</a></em>. Mark R. Giovinazzi, Evan Fitzmaurice, Arvind F. Gupta, …, Te Han, et al. (2026). AJ, 171, 286.</li>
+              <li data-cv-id="academic.publication_list.038"><em><a href="https://doi.org/10.1051/0004-6361/202556348">TOI-1259Ab: A warm Jupiter orbiting a K-dwarf white-dwarf binary on a low-obliquity orbit</a></em>. Hugo Veldhuis, Juan I. Espinoza-Retamal, Gudmundur Stefansson, …, Te Han, et al. (2026). A&amp;A, 708, A272.</li>
+              <li data-cv-id="academic.publication_list.002"><em><a href="https://doi.org/10.3847/1538-3881/ae4976">GEMS JWST: Transmission Spectroscopy of TOI-5205b Reveals Significant Stellar Contamination and a Metal-poor Atmosphere</a></em>. Caleb I. Cañas, Jacob Lustig-Yaeger, Shang-Min Tsai, …, Te Han, et al. (2026). AJ, 171, 260.</li>
+              <li data-cv-id="academic.publication_list.036"><em><a href="https://doi.org/10.3847/2515-5172/ae5790">QLP Data Release Notes 004: TESS-Gaia Light Curve Photometry Implementation</a></em>. Glen Petitpas, Jack Haviland, Te Han, et al. (2026). RNAAS, 10, 69.</li>
+              <li data-cv-id="academic.publication_list.005"><em><a href="https://doi.org/10.1051/0004-6361/202556365">An Earth-sized planet on a 5.4 h orbit around a nearby K dwarf</a></em>. Kaya Han Taş, Gudmundur Stefansson, Syarief N. M. Fariz, …, Te Han, et al. (2026). A&amp;A, 707, A238.</li>
+              <li data-cv-id="academic.publication_list.003"><em><a href="https://doi.org/10.3847/1538-3881/ae2fbb">Searching for GEMS: The Occurrence of Giant Planets Orbiting M Dwarfs within 100 pc</a></em>. Rowen I. Glusman, Caleb I. Cañas, Shubham Kanodia, Te Han, et al. (2026). AJ, 171, 146.</li>
+              <li data-cv-id="academic.publication_list.009"><em><a href="https://doi.org/10.3847/1538-4357/ae0c0f">A Catalog of M&amp;M Eclipsing Binaries with TESS</a></em>. Dominic Oddo, Diana Dragomir, Brian P. Powell, Veselin B. Kostov, Te Han (2026). ApJ, 996, 82.</li>
+            </ul>
+            <h3>2025</h3>
+            <ul class="pub-list">
+              <li data-cv-id="academic.publication_list.007"><em><a href="https://doi.org/10.3847/1538-3881/adf6db">Searching for GEMS: TOI-7149 b, an Inflated Giant Planet Causing a 12% Transit of a Fully Convective M-dwarf</a></em>. Shubham Kanodia, Caleb I. Cañas, Suvrath Mahadevan, …, Te Han, et al. (2025). AJ, 170, 203.</li>
+              <li data-cv-id="academic.publication_list.010"><em><a href="https://ui.adsabs.harvard.edu/abs/2025ApJ...988L...4H/">Hundreds of TESS Exoplanets Might Be Larger than We Thought</a></em>. Te Han, Paul Robertson, Timothy D. Brandt, et al. (2025). ApJL, 988, L4.</li>
+              <li data-cv-id="academic.publication_list.012"><em><a href="https://doi.org/10.3847/1538-3881/addc51">Searching for GEMS: Confirmation of TOI-5573 b, a Cool, Saturn-like Planet Orbiting an M Dwarf</a></em>. Rachel B. Fernandes, Shubham Kanodia, Megan Delamer, …, Te Han, et al. (2025). AJ, 170, 55.</li>
+              <li data-cv-id="academic.publication_list.011"><em><a href="https://doi.org/10.3847/1538-3881/add2ef">Searching for GEMS: Two Super-Jupiters Around M Dwarfs that May have Formed via Gravitational Instability</a></em>. Andrew Hotnisky, Shubham Kanodia, Jessica Libby-Roberts, …, Te Han, et al. (2025). AJ, 170, 1.</li>
+              <li data-cv-id="academic.publication_list.013"><em><a href="https://doi.org/10.3847/2041-8213/adadd7">TOI-6324 b: An Earth-mass Ultra-short-period Planet Transiting a Nearby M Dwarf</a></em>. Rena A. Lee, Fei Dai, Andrew W. Howard, …, Te Han, et al. (2025). ApJL, 983, L36.</li>
+              <li data-cv-id="academic.publication_list.014"><em><a href="https://ui.adsabs.harvard.edu/abs/2025RNAAS...9...63H/">NEIDSpecMatch: Stellar Parameter Estimation with NEID Spectra Using an Empirical Library</a></em>. Te Han, Paul Robertson, Caleb I. Cañas, et al. (2025). RNAAS, 9, 63.</li>
+              <li data-cv-id="academic.publication_list.015"><em><a href="https://doi.org/10.3847/1538-3881/ada7ea">Searching for GEMS: TOI-5688 A b, a Low-density Giant Orbiting a High-metallicity Early M-dwarf</a></em>. Varghese Reji, Shubham Kanodia, Joe P. Ninan, …, Te Han, et al. (2025). AJ, 169, 187.</li>
+              <li data-cv-id="academic.publication_list.016"><em><a href="https://doi.org/10.3847/1538-3881/ad9eb0">Jitter Across 15 yr: Leveraging Precise Photometry from Kepler and TESS to Extract Exoplanets from Radial Velocity Time Series</a></em>. Corey Beard, Paul Robertson, Jack Lubin, Te Han, et al. (2025). AJ, 169, 92.</li>
+            </ul>
+            <h3>2024</h3>
+            <ul class="pub-list">
+              <li data-cv-id="academic.publication_list.017"><em><a href="https://doi.org/10.3847/1538-3881/ad83d3">A Fourth Planet in the Kepler-51 System Revealed by Transit Timing Variations</a></em>. Kento Masuda, Jessica E. Libby-Roberts, John H. Livingston, …, Te Han, et al. (2024). AJ, 168, 294.</li>
+              <li data-cv-id="academic.publication_list.018"><em><a href="https://doi.org/10.3847/1538-3881/ad7796">Searching for GEMS: Characterizing Six Giant Planets Around Cool Dwarfs</a></em>. Shubham Kanodia, Arvind F. Gupta, Caleb I. Cañas, …, Te Han, et al. (2024). AJ, 168, 235.</li>
+              <li data-cv-id="academic.publication_list.019"><em><a href="https://doi.org/10.3847/1538-3881/ad6b22">Utilizing Photometry from Multiple Sources to Mitigate Stellar Variability in Precise Radial Velocities: A Case Study of Kepler-21</a></em>. Corey Beard, Paul Robertson, Mark R. Giovinazzi, …, Te Han, et al. (2024). AJ, 168, 149.</li>
+              <li data-cv-id="academic.publication_list.020"><em><a href="https://doi.org/10.3847/1538-3881/ad5a7d">An Earth-sized Planet on the Verge of Tidal Disruption</a></em>. Fei Dai, Andrew W. Howard, Samuel Halverson, …, Te Han, et al. (2024). AJ, 168, 101.</li>
+              <li data-cv-id="academic.publication_list.021"><em><a href="https://zenodo.org/records/13409799">TESS-Gaia Light Curve: High-precision, Dilution-free TESS FFI PSF Light Curve</a></em>. Te Han, Paul Robertson, and Timothy D. Brandt (2024). TESS Science Conference III, contribution 8.</li>
+              <li data-cv-id="academic.publication_list.022"><em><a href="https://doi.org/10.3847/1538-3881/ad27cb">Searching for Giant Exoplanets around M-dwarf Stars (GEMS) I: Survey Motivation</a></em>. Shubham Kanodia, Caleb I. Cañas, Suvrath Mahadevan, …, Te Han, et al. (2024). AJ, 167, 161.</li>
+              <li data-cv-id="academic.publication_list.023"><em><a href="https://doi.org/10.3847/2041-8213/ad1a19">TOI-4201: An Early M Dwarf Hosting a Massive Transiting Jupiter Stretching Theories of Core Accretion</a></em>. Megan Delamer, Shubham Kanodia, Caleb I. Cañas, …, Te Han, et al. (2024). ApJL, 962, L22.</li>
+              <li data-cv-id="academic.publication_list.024"><em><a href="https://ui.adsabs.harvard.edu/abs/2024AJ....167....4H/">TOI-5344 b: A Saturn-like Planet Orbiting a Super-solar Metallicity M0 Dwarf</a></em>. Te Han, Paul Robertson, Shubham Kanodia, et al. (2024). AJ, 167, 4.</li>
+            </ul>
+            <h3>2023</h3>
+            <ul class="pub-list">
+              <li data-cv-id="academic.publication_list.025"><em><a href="https://doi.org/10.3847/1538-3881/ace1ef">The Unusual M-dwarf Warm Jupiter TOI-1899 b: Refinement of Orbital and Planetary Parameters</a></em>. Andrea S. J. Lin, Jessica E. Libby-Roberts, Jaime A. Alvarado-Montes, …, Te Han, et al. (2023). AJ, 166, 90.</li>
+              <li data-cv-id="academic.publication_list.026"><em><a href="https://ui.adsabs.harvard.edu/abs/2023AJ....165...71H/abstract">TESS–Gaia Light Curve: A PSF-based TESS FFI Light-curve Product</a></em>. Te Han, Timothy D. Brandt (2023). AJ, 165, 71.</li>
+            </ul>
+          </div>
         </details>
         <details>
           <summary>Awarded telescope time</summary>
@@ -445,12 +448,11 @@
         <p>Have an idea, a dataset, or a mission concept? I would love to hear about it.</p>
       </div>
       <div class="contact-card">
-        <p><strong>Email</strong>: <a href="mailto:tehan@mit.edu">tehan@mit.edu</a></p>
-        <p><strong>Office</strong>: MIT Kavli Institute for Astrophysics and Space Research, Room 37-438N</p>
         <div class="cta-group">
-          <a class="btn primary" href="mailto:tehan@mit.edu?subject=Hello%20from%20the%20web">Start a conversation</a>
+          <a class="btn primary" href="mailto:tehan@mit.edu">tehan@mit.edu</a>
           <a class="btn ghost" href="https://scholar.google.com/citations?user=aPLmEe8AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
         </div>
+        <p><strong>Office</strong> · MIT Kavli Institute for Astrophysics and Space Research, Room 37-438N</p>
       </div>
     </section>
   </main>
@@ -467,35 +469,61 @@
   <script>
     const toggle = document.getElementById('themeToggle');
     toggle.addEventListener('click', () => {
-      document.documentElement.classList.toggle('dark');
-      localStorage.setItem('th_theme',
-        document.documentElement.classList.contains('dark') ? 'dark' : 'light'
-      );
+      const dark = document.documentElement.classList.toggle('dark');
+      toggle.setAttribute('aria-pressed', String(dark));
+      localStorage.setItem('th_theme', dark ? 'dark' : 'light');
     });
     (function initTheme(){
       const saved = localStorage.getItem('th_theme');
       if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
         document.documentElement.classList.add('dark');
+        toggle.setAttribute('aria-pressed', 'true');
       }
     })();
-    const links = [...document.querySelectorAll('.nav a')];
+    const nav = document.getElementById('primary-nav');
+    const menuButton = document.querySelector('.sections-toggle');
+    const menuIsOpen = () => menuButton.getAttribute('aria-expanded') === 'true';
+    const closeMenu = () => menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.hidden = false;
+    menuButton.addEventListener('click', () => {
+      menuButton.setAttribute('aria-expanded', String(!menuIsOpen()));
+    });
+    document.addEventListener('click', event => {
+      if (!menuButton.contains(event.target)) closeMenu();
+    });
+    document.addEventListener('focusin', event => {
+      if (event.target !== menuButton && !nav.contains(event.target)) closeMenu();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menuIsOpen()) {
+        closeMenu();
+        menuButton.focus();
+      }
+    });
+    window.matchMedia('(max-width:680px)').addEventListener('change', closeMenu);
+
+    const links = [...nav.querySelectorAll('a')];
     const sections = links
       .map(a => document.querySelector(a.getAttribute('href')))
       .filter(Boolean);
     const updateActiveLink = () => {
       const y = window.scrollY + 160;
-      let active = 0;
+      let active = -1;
       sections.forEach((sec, i) => {
         if (sec.offsetTop <= y) active = i;
       });
+      if (Math.ceil(window.scrollY + window.innerHeight) >= document.documentElement.scrollHeight) {
+        active = sections.length - 1;
+      }
       links.forEach((a, i) => {
         const isActive = i === active;
         a.classList.toggle('active', isActive);
-        if (isActive) a.setAttribute('aria-current', 'page');
+        if (isActive) a.setAttribute('aria-current', 'location');
         else a.removeAttribute('aria-current');
       });
     };
     window.addEventListener('scroll', updateActiveLink, { passive: true });
+    window.addEventListener('resize', updateActiveLink);
     window.addEventListener('load', updateActiveLink);
     updateActiveLink();
     document.getElementById('year').textContent = new Date().getFullYear();
