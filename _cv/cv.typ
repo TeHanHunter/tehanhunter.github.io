@@ -69,7 +69,7 @@
   ]))
 }
 #section("Media Coverage", selected("media_coverage").map(p => [
-  #dated([*#link(p.url, p.outlet)* — “#p.title”], str(p.year))
+  #dated([*#link(p.url, p.outlet)* — “#p.title”#if p.at("interview", default: false) [ · Interview with #p.author]], str(p.year))
 ]))
 #section("Skills", selected("skills").map(p => [*#p.category*: #p.description]))
 #pagebreak(weak: true)

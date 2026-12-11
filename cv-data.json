@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "profile": {
     "name": "Te Han",
     "email": "tehan@mit.edu",
@@ -163,6 +163,7 @@
       "academic.publication_list.006"
     ],
     "media_coverage": [
+      "academic.media_coverage.010",
       "academic.media_coverage.009",
       "academic.media_coverage.008",
       "academic.media_coverage.007",
@@ -331,6 +332,17 @@
       "date": "2026-12-10",
       "year": 2026,
       "url": "https://www.space.mit.edu/news/mit-team-confirms-orbit-and-brightness-of-dwarf-planet-candidate-ed138/"
+    },
+    "academic.media_coverage.010": {
+      "id": "academic.media_coverage.010",
+      "outlet": "NPR, All Things Considered",
+      "title": "AI finds a dwarf planet",
+      "author": "Geoff Brumfiel",
+      "date": "2026-12-10",
+      "year": 2026,
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070738/ai-finds-a-dwarf-planet",
+      "interview": true,
+      "homepage": false
     },
     "academic.mentorship_teaching.001": {
       "id": "academic.mentorship_teaching.001",

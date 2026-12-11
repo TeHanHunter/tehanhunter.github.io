@@ -87,7 +87,8 @@ def cv_panels(data):
     lines += panel("Talks & posters", entry_list(select("presentations"), talk))
     activities = select("teaching") + select("service") + select("observing")
     lines += panel("Teaching, service & observing", entry_list(activities, activity_text))
-    lines += panel("Media coverage", entry_list(select("media_coverage"), media))
+    homepage_media = [p for p in select("media_coverage") if p.get("homepage", True)]
+    lines += panel("Media coverage", entry_list(homepage_media, media))
     lines += panel("Skills", entry_list(select("skills"), skill))
     return "\n".join(lines)
 
