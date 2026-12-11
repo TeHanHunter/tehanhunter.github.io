@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "profile": {
     "name": "Te Han",
     "email": "tehan@mit.edu",
@@ -163,6 +163,8 @@
       "academic.publication_list.006"
     ],
     "media_coverage": [
+      "academic.media_coverage.009",
+      "academic.media_coverage.008",
       "academic.media_coverage.007",
       "academic.media_coverage.001",
       "academic.media_coverage.002",
@@ -311,6 +313,24 @@
       "title": "Seven Years of TESS Precovery Observations of the Dwarf-planet Candidate 2026 ED138",
       "year": 2026,
       "url": "https://tess.mit.edu/news/seven-years-of-tess-precovery-observations-of-the-dwarf-planet-candidate-2026-ed/"
+    },
+    "academic.media_coverage.008": {
+      "id": "academic.media_coverage.008",
+      "outlet": "The Guardian",
+      "title": "New dwarf planet identified beyond Neptune – with a little help from AI",
+      "author": "Maya Yang",
+      "date": "2026-12-09",
+      "year": 2026,
+      "url": "https://www.theguardian.com/science/2026/dec/09/dwarf-planet-discovered-tess-tno-2-ai"
+    },
+    "academic.media_coverage.009": {
+      "id": "academic.media_coverage.009",
+      "outlet": "MIT Kavli Institute",
+      "title": "MIT team confirms orbit and brightness of dwarf planet candidate ED138",
+      "author": "Avery Truman",
+      "date": "2026-12-10",
+      "year": 2026,
+      "url": "https://www.space.mit.edu/news/mit-team-confirms-orbit-and-brightness-of-dwarf-planet-candidate-ed138/"
     },
     "academic.mentorship_teaching.001": {
       "id": "academic.mentorship_teaching.001",

@@ -74,8 +74,10 @@ def cv_panels(data):
         all_papers.append(f"          <h3>{year}</h3>")
         all_papers.extend(entry_list(group, paper_text))
 
+    first_author = select("publications")
     lines = panel("Awards & honors", entry_list(select("awards"), awards))
-    lines += panel("First-author publications & manuscripts", entry_list(select("publications"), paper_text))
+    lines += panel(f"First-author publications & manuscripts ({len(first_author)})",
+                   entry_list(first_author, paper_text))
     lines += panel(f"All publications ({len(papers)})", [
         '          <div id="publications" role="group" aria-label="All publications" tabindex="-1">',
         *("  " + line for line in all_papers),
